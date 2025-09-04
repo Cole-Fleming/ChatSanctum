@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChatSanctum", "ChatSanctum.csproj", "{EB303F5B-78BE-BC58-0710-EBEAAC062120}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EB303F5B-78BE-BC58-0710-EBEAAC062120}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EB303F5B-78BE-BC58-0710-EBEAAC062120}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EB303F5B-78BE-BC58-0710-EBEAAC062120}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EB303F5B-78BE-BC58-0710-EBEAAC062120}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2DF5F737-2D82-4C1D-ACA1-6301E267C20A}
+	EndGlobalSection
+EndGlobal
